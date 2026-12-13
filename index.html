@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Deiii ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Welcome Page -->
+<section class="welcome-page">
+
+    <div class="welcome-hearts">
+        <span>💗</span>
+        <span>💕</span>
+        <span>💜</span>
+        <span>✨</span>
+        <span>💖</span>
+        <span>🌸</span>
+    </div>
+
+    <div class="welcome-content">
+
+        <div class="welcome-tag">
+            ✨ A SPECIAL DAY IS COMING ✨
+        </div>
+
+        <div class="welcome-icon">🎁</div>
+
+        <h1>Hey Deiii! ❤️</h1>
+
+        <h2>Special Surprise For You!</h2>
+
+        <p class="welcome-text">
+            A little surprise made with lots of love...
+        </p>
+
+        <p class="welcome-subtext">
+            Filled with memories, smiles, and endless love.
+        </p>
+
+        <div class="welcome-date">
+            <span>🎂</span>
+            18 December 2026
+            <span>💗</span>
+        </div>
+
+        <button onclick="enterWebsite()" class="welcome-button">
+            Open Your Surprise
+            <span>💌</span>
+        </button>
+
+        <p class="welcome-footer">
+            Made with endless love, just for you ♡
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Main Birthday Page -->
+
+<!-- Main Birthday Countdown Page -->
+<section id="main-page" class="countdown-page hidden">
+
+    <div class="countdown-hearts">
+        <span>💗</span>
+        <span>✨</span>
+        <span>💕</span>
+        <span>🌸</span>
+        <span>💜</span>
+    </div>
+
+    <div class="countdown-content">
+
+        <p class="countdown-tag">
+            ✨ THE WAIT IS ALMOST OVER ✨
+        </p>
+
+        <div class="countdown-gift">🎁</div>
+
+        <h1>Happy Birthday Daa! 🎂❤️</h1>
+
+        <p class="countdown-description">
+            Today is all about you and the happiness
+            you bring into my life.
+        </p>
+
+        <div class="birthday-date">
+            💗 18 December 2026 💗
+        </div>
+
+        <h2>Your Special Day Is Coming In...</h2>
+
+        <div class="countdown-container">
+
+            <div class="countdown-box">
+                <h2 id="days">00</h2>
+                <p>Days</p>
+            </div>
+
+            <div class="countdown-box">
+                <h2 id="hours">00</h2>
+                <p>Hours</p>
+            </div>
+
+            <div class="countdown-box">
+                <h2 id="minutes">00</h2>
+                <p>Minutes</p>
+            </div>
+
+            <div class="countdown-box">
+                <h2 id="seconds">00</h2>
+                <p>Seconds</p>
+            </div>
+
+        </div>
+
+        <p class="countdown-footer">
+            Every second brings me closer to celebrating YOU! 🥹❤️
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Photo Gallery -->
+
+<!-- Photo Gallery Page -->
+<section id="gallery" class="gallery-section hidden">
+
+    <div class="gallery-heading">
+        <span>📸 ✨ 💗</span>
+        <h1>Our Little World</h1>
+        <p>Every picture holds a beautiful memory of us ❤️</p>
+    </div>
+
+    <div class="gallery-decoration">
+        <span>♡</span>
+        <span>✦</span>
+        <span>♡</span>
+    </div>
+
+    <div class="photo-frame">
+
+        <div class="photo-label">A MEMORY WITH YOU 💕</div>
+
+        <div class="photo-container">
+            <img id="slideshow-image"
+                 src="images/photo1.jpeg"
+                 alt="Our beautiful memory">
+        </div>
+
+        <p class="photo-caption">
+            Every moment with you is my favourite memory 🥹
+        </p>
+
+    </div>
+
+    <div class="slideshow-buttons">
+        <button onclick="previousPhoto()">❮ Previous</button>
+        <button onclick="nextPhoto()">Next ❯</button>
+    </div>
+
+    <p class="gallery-footer">
+        Four pictures, countless feelings, endless memories 💗
+    </p>
+
+    <button onclick="openReasons()" class="next-button">
+        Next Surprise 💌
+    </button>
+
+</section>
+
+<!-- 18 Reasons Section -->
+<section id="reasons" class="reasons-section hidden">
+    <h1>18 Reasons Why I Love You ❤️</h1>
+
+    <p>Because there are a million little things that make you special.</p>
+
+    <div class="reasons-container">
+
+    <div class="polaroid">
+        <span>01</span>
+        <p>Your beautiful smile ❤️</p>
+        <small>Forever my favourite 💗</small>
+    </div>
+
+    <div class="polaroid">
+        <span>02</span>
+        <p>The way you make me laugh 😂</p>
+        <small>My happiness person 💕</small>
+    </div>
+
+    <div class="polaroid">
+        <span>03</span>
+        <p>Your caring heart 🥺</p>
+        <small>So precious to me 💖</small>
+    </div>
+
+    <div class="polaroid">
+        <span>04</span>
+        <p>The way you understand me 🫶</p>
+        <small>My safe place ❤️</small>
+    </div>
+
+    <div class="polaroid">
+        <span>05</span>
+        <p>Your cute little habits 😘</p>
+        <small>Everything about you!</small>
+    </div>
+
+    <div class="polaroid">
+        <span>06</span>
+        <p>You make my days special ✨</p>
+        <small>Every single day 💗</small>
+    </div>
+
+    <div class="polaroid">
+        <span>07</span>
+        <p>Your lovely voice 🎶</p>
+        <small>My favourite sound 💜</small>
+    </div>
+
+    <div class="polaroid">
+        <span>08</span>
+        <p>The happiness you bring 🌸</p>
+        <small>You brighten my world!</small>
+    </div>
+
+    <div class="polaroid">
+        <span>09</span>
+        <p>Your beautiful personality 🥰</p>
+        <small>One of a kind ❤️</small>
+    </div>
+
+    <div class="polaroid">
+        <span>10</span>
+        <p>Every moment with you 📸</p>
+        <small>Memories forever 💕</small>
+    </div>
+
+    <div class="polaroid">
+        <span>11</span>
+        <p>Your endless support 🤗</p>
+        <small>Always there for me 💗</small>
+    </div>
+
+    <div class="polaroid">
+        <span>12</span>
+        <p>Your silly jokes 😂</p>
+        <small>Never stop making me laugh!</small>
+    </div>
+
+    <div class="polaroid">
+        <span>13</span>
+        <p>Your kindness 💝</p>
+        <small>A heart of gold ❤️</small>
+    </div>
+
+    <div class="polaroid">
+        <span>14</span>
+        <p>The way you make me feel loved 🫂</p>
+        <small>My favourite feeling 💗</small>
+    </div>
+
+    <div class="polaroid">
+        <span>15</span>
+        <p>Your honesty 💜</p>
+        <small>Something I treasure</small>
+    </div>
+
+    <div class="polaroid">
+        <span>16</span>
+        <p>Our beautiful memories 🌷</p>
+        <small>Forever in my heart</small>
+    </div>
+
+    <div class="polaroid">
+        <span>17</span>
+        <p>The way you are yourself 🥹</p>
+        <small>Never change, Deiii!</small>
+    </div>
+
+    <div class="polaroid">
+        <span>18</span>
+        <p>Simply because you're MINE! ❤️</p>
+        <small>My favourite human forever 💍</small>
+        
+    </div>
+
+</div>
+<button onclick="openCake()" class="next-button">
+    Let's Celebrate Your Birthday 🎂
+</button>
+
+</section> 
+<!-- Birthday Celebration Page -->
+<section id="cake-page" class="cake-section hidden">
+
+    <h1>Happy Birthday CHLW ❤️</h1>
+
+    <p>18 candles, 18 wishes, and endless love! ✨</p>
+
+    <div class="birthday-cake">
+        <div class="candles">
+            <span class="candle">🕯️</span>
+            <span class="candle">🕯️</span>
+            <span class="candle">🕯️</span>
+        </div>
+
+        <div class="cake-top">💗</div>
+        <div class="cake-body">🎂</div>
+    </div>
+
+    <button onclick="blowCandles()" class="next-button">
+        Make a Wish & Blow Candles! click the button 🎉
+    </button>
+
+    <h2 id="birthday-message" class="hidden">
+        Your wish deserves to come true! ❤️
+    </h2>
+    <button onclick="openTimeline()" class="next-button">
+    Discover Our Little Journey 💗
+</button>
+
+</section>
+
+<!-- Our Timeline Page -->
+<section id="timeline-page" class="timeline-section hidden">
+
+    <h1>Our Little Journey 💗</h1>
+    <p>Every moment with you becomes a beautiful memory.</p>
+
+<div class="timeline-container">
+
+    <div class="timeline-card" onclick="this.classList.toggle('active')">
+        <span>🌸</span>
+        <h2>The Beginning</h2>
+        <p>starting point yengna thiruvizha but ennaku sathiyama therla anga avaloo peruu irunthum unnaku yen enna pudichithunu paravala athuvum nallathuku than</p>
+
+        <div class="memory-note">
+            This little moment will always be special to me. ❤️
+        </div>
+    </div>
+
+    <div class="timeline-card" onclick="this.classList.toggle('active')">
+        <span>💕</span>
+        <h2>A Special Memory</h2>
+        <p>favourite memory naa..... unkooda iruntha yella neram muu ennaku romba pudikum yehtu romba pudichithu na first time k3 la meet panna apoo konja kooda yosikama nee shoulder kaii potathu</p>
+
+        <div class="memory-note">
+            This little moment will always be special to me. ❤️
+        </div>
+    </div>
+
+    <div class="timeline-card" onclick="this.classList.toggle('active')">
+        <span>🥰</span>
+        <h2>Our Happy Moments</h2>
+        <p>oru oru time sanda varapo naa kocikitu irukura poo thapu enmela iruntha kooda nee explain pannuvala naa unnaku yevaloo imp nu the way you love me athala ketu kitey irukulam pola irukum</p>
+
+        <div class="memory-note">
+            This little moment will always be special to me. ❤️
+        </div>
+    </div>
+
+    <div class="timeline-card" onclick="this.classList.toggle('active')">
+        <span>✨</span>
+        <h2>Forever More</h2>
+        <p>And our beautiful journey continues forever ..........</p>
+
+        
+    </div>
+
+</div>
+<button onclick="openFinalPage()" class="next-button">
+    One Last Surprise For You ❤️
+</button>
+
+</section>
+<!-- Final Birthday Surprise -->
+<section id="final-page" class="final-section hidden">
+
+    <h1>One Last Thing</h1>
+
+    <div class="final-card">
+        <div class="final-heart">💗</div>
+
+        <h2>You're My Favourite Person!</h2>
+
+        <p>
+            No matter how many birthdays come and go,
+            I wish to celebrate every little happiness with you.
+            Thank you for being you, for loving me,
+            and for making my world more beautiful.
+        </p>
+
+        <h2>Happy Birthday CHLW 🎂</h2>
+
+        <p>With all my love, always and forever. ❤️</p>
+
+        <button onclick="virtualHug()" class="next-button">
+            Sending You a Big Virtual Hug 🫂
+            click this
+        </button>
+
+        <h2 id="hug-message" class="hidden">
+            Tightest hug for youuu! 🫂💕
+        </h2>
+    </div>
+
+</section>
+
+    <audio id="background-music" loop>
+    <source src="audio/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-button" onclick="toggleMusic()">
+    ♫ Music: ON
+</button>
+<script src="script.js"></script>
+</body>
+</html>
